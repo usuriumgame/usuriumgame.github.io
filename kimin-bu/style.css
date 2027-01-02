@@ -1,0 +1,15 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f5b428;color:#182b47;font:600 17px/1.55 ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",sans-serif}
+main{max-width:640px;margin:0 auto;padding:44px 20px 60px}
+header{position:relative;background:#182b47;color:#f7edd5;padding:42px 26px 20px;margin-bottom:30px;text-align:center;clip-path:polygon(34px 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%,0 34px)}
+header::before{content:"";position:absolute;top:15px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#f5b428}
+h1{font:700 32px/1.1 "Avenir Next Condensed","Arial Narrow",Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-wrap:balance;margin:0 0 6px}
+header p{margin:0;color:#9cceb8}
+article{background:#f7edd5;box-shadow:4px 5px 0 #0f1c31;padding:24px 24px 12px;margin:0 0 28px}
+h2{font:700 24px/1.2 "Avenir Next Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;color:#be3e2f;margin:0 0 10px}
+h3{font-size:17px;font-weight:800;margin:18px 0 3px}
+p{margin:0 0 10px}
+a{color:#266f5a;font-weight:800}
+footer{font-size:15px}
+footer a{color:#182b47}
