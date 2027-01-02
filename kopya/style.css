@@ -1,0 +1,17 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#286459;color:#193761;font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Trebuchet MS",sans-serif}
+main{max-width:660px;margin:0 auto;padding:34px 16px 52px}
+header{color:#fffbef;padding:0 6px 26px}
+h1{font:700 33px/1.15 "Bradley Hand","Segoe Print","Comic Sans MS",cursive;margin:0 0 6px;text-wrap:balance}
+header p{margin:0;color:#cfe8dd}
+article{position:relative;margin:0 0 34px;padding:30px 22px 16px 54px;color:#193761;background:linear-gradient(90deg,transparent 38px,#e8404380 38px,#e8404380 40px,transparent 40px),linear-gradient(#dfeaf0 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,#dfeaf0 1px,transparent 1px) 0 0/24px 100%,#fffbef;box-shadow:0 3px 0 #1b453d}
+article::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:25px;margin-left:-48px;background:#f8d77ae6;transform:rotate(-2.5deg)}
+h2{font:700 27px/1.2 "Bradley Hand","Segoe Print","Comic Sans MS",cursive;margin:0 0 10px}
+h2 span{background:linear-gradient(transparent 52%,#ffdf43 52%,#ffdf43 92%,transparent 92%);padding:0 6px 0 2px}
+h3{font-size:17px;font-weight:800;margin:18px 0 2px;color:#b3262b}
+p{margin:0 0 10px}
+a{color:#193761;font-weight:700;text-decoration-thickness:2px;text-decoration-color:#e84043;text-underline-offset:3px}
+footer{color:#fffbef;font-size:15px;padding:0 6px}
+footer a{color:#fffbef}
+@media(max-width:480px){article{padding:28px 16px 14px 42px;background-position:-12px 0,0 0,0 0,0 0}h1{font-size:28px}}
